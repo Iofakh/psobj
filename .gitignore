@@ -1,0 +1,11 @@
+# Секреты
+.env
+
+# Данные бота
+data.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+wg0.conf
